@@ -1,0 +1,12 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block body_class %}deathstar-bg{% endblock %}
+{% block content %}
+<style>body{background-image:url("{% static 'empire/backgrounds/deathstar.jpg' %}")}</style>
+<h1>Create Death Star</h1>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit" class="btn btn-primary">Save</button>
+</form>
+{% endblock %}

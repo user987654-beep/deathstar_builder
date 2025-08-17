@@ -1,0 +1,19 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block body_class %}deathstar-bg{% endblock %}
+{% block content %}
+
+<h1>Death Stars</h1>
+<a href="{% url 'deathstar_create' %}" class="btn btn-light mb-3">Add New</a>
+<ul class="list-group">
+  {% for item in items %}
+  <li class="list-group-item bg-dark text-white">
+      <span><strong>Name:</strong> {{item.name}}</span>
+      <span><strong>Completion:</strong> {{item.completion_percent}}</span>
+      <span><strong>Turbolasers:</strong> {{item.turbolaser_batteries}}</span>
+      <span><strong>Sector:</strong> {{item.sector}}</span>
+    
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}

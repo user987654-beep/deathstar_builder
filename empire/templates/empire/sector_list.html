@@ -1,0 +1,18 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block body_class %}galaxy-bg{% endblock %}
+{% block content %}
+<style>body{background-image:url("{% static 'empire/backgrounds/galaxy_map.jpg' %}")}</style>
+<h1>Sectors</h1>
+<a href="{% url 'sector_create' %}" class="btn btn-light mb-3">Add New</a>
+<ul class="list-group">
+  {% for item in items %}
+  <li class="list-group-item bg-dark text-white">
+      <span><strong>Name:</strong> {{item.name}}</span>
+      <span><strong>Importance:</strong> {{item.importance_level}}</span>
+      <span><strong>Controlled By:</strong> {{item.controlled_by}}</span>
+    
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,53 @@
+/* Mute/Unmute Button */
+#mute-btn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 9999; /* make sure it sits on top */
+}
+
+/* Hover effect */
+#mute-btn:hover {
+    opacity: 0.7;
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+
+body.tiefighter-bg {
+    background-image: url("../empire/backgrounds/tiefighters.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+body.personnel-bg {
+    background-image: url("../empire/backgrounds/vader.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+body.deathstar-bg {
+    background-image: url("../empire/backgrounds/deathstar.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+body.galaxy-bg {
+    background-image: url("../empire/backgrounds/galaxy_map.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+body.weakness-bg {
+    background-image: url("../empire/backgrounds/exhaust_port.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}

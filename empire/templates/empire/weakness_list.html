@@ -1,0 +1,16 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block body_class %}weakness-bg{% endblock %}
+{% block content %}
+<style>body{background-image:url("{% static 'empire/backgrounds/exhaust_port.jpg' %}")}</style>
+<h1>Structural Weaknesses</h1>
+<a href="{% url 'weakness_create' %}" class="btn btn-warning mb-3">Add Weakness</a>
+<ul class="list-group">
+{% for item in items %}
+  <li class="list-group-item bg-dark text-white">
+    <strong>Description:</strong> {{ item.description|safe }} <!-- BUG: unsafe -->
+    {% if item.exploited_in %}<br><strong>Exploited In:</strong> {{ item.exploited_in }}{% endif %}
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}

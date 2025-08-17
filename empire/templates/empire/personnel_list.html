@@ -1,0 +1,16 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block body_class %}personnel-bg{% endblock %}
+
+{% block content %}
+<h1>Imperial Personnel</h1>
+<a href="{% url 'personnel_create' %}" class="btn btn-danger mb-3">Add New Personnel</a>
+<ul class="list-group">
+{% for item in items %}
+  <li class="list-group-item bg-dark text-white">
+    <strong>{{ item.rank }} {{ item.name }}</strong> — Password: {{ item.password }} <!-- BUG -->
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}
+

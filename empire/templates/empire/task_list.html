@@ -1,0 +1,14 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block content %}
+<h1>Maintenance & Issue Reports</h1>
+<a href="{% url 'task_create' %}" class="btn btn-info mb-3">Report New Task</a>
+<ul class="list-group">
+  {% for task in items %}
+    <li class="list-group-item bg-dark text-white">
+      <strong>{{ task.title|safe }}</strong> — {{ task.description|safe }} <!-- XSS BUG -->
+      <br><em>Executed title result: {{ task.execute_title }}</em> <!-- RCE BUG -->
+    </li>
+  {% endfor %}
+</ul>
+{% endblock %}

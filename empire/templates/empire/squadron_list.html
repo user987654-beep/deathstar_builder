@@ -1,0 +1,18 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block body_class %}tiefighter-bg{% endblock %}
+{% block content %}
+<style>body{background-image:url("{% static 'empire/backgrounds/tiefighters.jpg' %}")}</style>
+<h1>TIE Fighter Squadrons</h1>
+<a href="{% url 'squadron_create' %}" class="btn btn-light mb-3">Add New</a>
+<ul class="list-group">
+  {% for item in items %}
+  <li class="list-group-item bg-dark text-white">
+      <span><strong>Designation:</strong> {{item.designation}}</span>
+      <span><strong>Fighters:</strong> {{item.num_fighters}}</span>
+      <span><strong>Commander:</strong> {{item.commander}}</span>
+    
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}

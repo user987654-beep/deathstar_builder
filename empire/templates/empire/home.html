@@ -1,0 +1,34 @@
+{% extends "empire/base.html" %}
+{% load static %}  <!-- ALWAYS add this line after extends -->
+{% block body_class %}deathstar-bg{% endblock %}
+{% block content %}
+<h1>🛠️ Welcome to the Death Star Builder Portal</h1>
+<p>
+    Congratulations, recruit. You've just enlisted in the Empire's most ambitious construction project since the Galactic Senate was dissolved. Your mission? To oversee the development of the Empire's latest superweapon: the Death Star.
+</p>
+
+<h3>What to Expect:</h3>
+<ul class="text-start">
+    <li><strong>Design Flaws:</strong> Every great project has its quirks. Ours just happens to be a planet-destroying laser with a conveniently placed exhaust port.</li>
+    <li><strong>Security Oversights:</strong> We've left a few... intentional vulnerabilities. After all, how else would the Rebellion have a fighting chance?</li>
+    <li><strong>Team Dynamics:</strong> Work alongside the galaxy's finest engineers, contractors, and the occasional Sith Lord.</li>
+    <li><strong>Endless Meetings:</strong> Prepare for daily briefings, status updates, and the occasional Force choke when deadlines aren't met.</li>
+</ul>
+
+<h3>Your Tools:</h3>
+<ul class="text-start">
+    <li><strong>Personnel Management:</strong> Oversee the recruitment and management of Imperial staff. Remember, a well-chosen team can make all the difference... unless they're Rebel spies.</li>
+    <li><strong>Squadron Deployment:</strong> Coordinate TIE fighter squadrons for patrols and defense. Just don't ask about the trench run.</li>
+    <li><strong>Task Assignment:</strong> Delegate tasks to ensure the timely completion of the Death Star. Efficiency is key—unless you're Darth Vader, in which case, intimidation works wonders.</li>
+</ul>
+
+<h3>A Word of Caution:</h3>
+<p>
+    While the Death Star is a marvel of engineering, it's not without its challenges. Be prepared for unexpected system failures, surprise inspections, and the occasional sabotage attempt. But with your leadership, we're confident the Empire will have a fully operational battle station in no time.
+</p>
+<p>This UI is under-secured, and slightly cursed. Just like the Death Star project.</p>
+<ul>
+  <li>Use the nav above to browse each section.</li>
+  <li>Try the API: <code>/api/deathstars/</code>, <code>/api/tasks/</code>, etc.</li>
+</ul>
+{% endblock %}
